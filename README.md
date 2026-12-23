@@ -1,3 +1,6 @@
+All systems are simulated and run in an isolated lab, for defensive learning only.
+
+
 # FridgeCtrl Lab (Phase 2 starter)
 
 A deliberately vulnerable simulated supermarket fridge controller, for
