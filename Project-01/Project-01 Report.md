@@ -1,4 +1,6 @@
-# FridgeCtrl Lab (Phase 2 starter)
+# Incident Report — Project 1: Fridge Controller (localhost)
+
+**Lab:** Supermarket Security Lab · **Environment:** isolated VirtualBox lab, localhost only · **Scope:** simulated system, defensive education only.
 
 A deliberately vulnerable simulated supermarket fridge controller, for
 learning security in an **isolated lab only**. Never expose it to the
