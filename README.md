@@ -1,42 +1,70 @@
 All systems are simulated and run in an isolated lab, for defensive learning only.
 
+# 🛒 Supermarket Security Lab
 
-# FridgeCtrl Lab (Phase 2 starter)
+> A self-directed DFIR lab: I build a deliberately vulnerable, fictional
+> supermarket system, attack it in an isolated environment, then investigate
+> and harden it — documenting every step like a real incident responder.
 
-A deliberately vulnerable simulated supermarket fridge controller, for
-learning security in an **isolated lab only**. Never expose it to the
-internet or your real network.
+![Status](https://img.shields.io/badge/status-active-brightgreen)
+![Focus](https://img.shields.io/badge/focus-DFIR-blue)
+![Level](https://img.shields.io/badge/level-student%20project-orange)
 
-## Run it
+I'm an **MSc Cybersecurity student** teaching myself **Digital Forensics &
+Incident Response (DFIR)** by doing. This repo is my learning in the open —
+each project adds one new skill on top of the last.
 
-1. Install Python 3 if you don't have it.
-2. In a terminal, from this folder:
+> ⚠️ **Scope & ethics:** Everything here is **simulated** and runs in an
+> **isolated lab** (VirtualBox, host-only network, no internet exposure).
+> This project is for **Defensive education only**.
 
-   ```
-   pip install flask
-   python app.py
-   ```
+---
 
-3. Open http://127.0.0.1:5000 in your browser.
-4. Log in with `admin` / `admin`.
-5. You'll see three fridges. Click "toggle defrost" on one and watch
-   its current temperature climb toward 50C over the next ~minute.
-   That's the meltdown.
+## 💡 Why this exists
 
-## The planted weaknesses (what you'll attack, then fix)
+In late 2026, attackers raised the temperature of refrigeration systems in
+European supermarkets by exploiting internet-exposed controllers protected
+only by default passwords — spoiling food and, in places, starting fires. I
+rebuilt a simplified version to understand how such attacks work, and more
+importantly, **How to detect and prevent them**.
 
-- **VULN 1** — hard-coded session secret `changeme`
-- **VULN 2** — default credentials `admin/admin`
-- **VULN 3** — no rate limiting on login (unlimited brute force)
-- **VULN 4** — `/api/set` needs no login at all
+---
 
-Each is marked with a `# VULN` comment in `app.py`.
+## 🧪 Projects
 
-## Next phases
-- Phase 4: attack it (find it, brute force, flip defrost via the open API)
-- Phase 5: harden it (fix each VULN)
-- Phase 6: re-attack and write up the before/after
+| # | Project | What it demonstrates | Report |
+|---|---------|----------------------|--------|
+| 1 | Vulnerable fridge controller (localhost) | The build → break → investigate cycle; finding and explaining vulnerabilities | [📄](Project-01/) |
+| 2 | Networked attack (Kali → Ubuntu) | Network recon with `nmap`, remote exploitation, **log-based attribution** | [📄](Project-02/) |
 
+*More projects in progress — see the roadmap below.*
 
-- Project 2
+---
+
+## 🛠️ Skills demonstrated
+
+- **Reconnaissance** — Host discovery & service enumeration (`nmap`)
+- **Exploitation** — Identifying and abusing weaknesses in a controlled lab
+- **Incident response** — Timeline reconstruction and incident reporting
+- **Root-cause analysis & hardening** — Mapping each fix to a weakness
+- **Lab engineering** — Linux, Python/Flask, VirtualBox, isolated networking
+
+---
+
+## 🗺️ Roadmap
+
+- [x] **Project 1** — vulnerable controller (localhost)
+- [x] **Project 2** — networked attack
+- [ ] **Project 3** — logging & first full investigation
+- [ ] **Project 4** — pivoting to a back-end database
+- [ ] **Project 5** — credential attacks
+- [ ] **Project 6** — disk & memory forensics
+- [ ] **Project 7** — blind incident response (capstone)
+
+---
+
+## 👤 About me
+
+MSc Cybersecurity student (University of Hertfordshire) working toward a
+career in **DFIR and OSINT**. Building this lab in public to learn by doing.
  — Networked attack: default creds + a controller exposed on the network. [Report](project-02/project2-report.md)
