@@ -33,3 +33,7 @@ Each is marked with a `# VULN` comment in `app.py`.
 - Phase 4: attack it (find it, brute force, flip defrost via the open API)
 - Phase 5: harden it (fix each VULN)
 - Phase 6: re-attack and write up the before/after
+
+
+- Project 2
+ — Networked attack: default creds + a controller exposed on the network. [Report](project-02/project2-report.md)
